@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema de Calificaciones</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Sistema de Calificaciones</h1>
+    <p>Alumno: <strong>Manuel Castro Olivo</strong></p>
+    <p>Carrera: Ingeniería en Desarrollo y Gestión de Software</p>
+    <p>Grupo: 10° A Vespertino</p>
+  </header>
+
+  <main class="contenedor">
+    <section class="tabla">
+      <h2>Cuatrimestre: Mayo - Agosto 2025</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Materia</th>
+            <th>Profesor</th>
+            <th>Parcial 1</th>
+            <th>Parcial 2</th>
+            <th>Parcial 3</th>
+            <th>Cal Final</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody id="tabla-materias">
+          <!-- Se llena dinámicamente con JS -->
+        </tbody>
+      </table>
+    </section>
+
+    <aside class="imagen">
+      <img src="quijote.png" alt="Figura metálica Don Quijote">
+    </aside>
+  </main>
+
+  <section class="calificacion-detallada">
+    <h2>Subir Calificación</h2>
+    <form id="form-calificacion">
+      <label for="materia">Materia:</label>
+      <select id="materia" required></select>
+
+      <label for="parcial">Parcial:</label>
+      <select id="parcial" required>
+        <option value="1">Parcial 1</option>
+        <option value="2">Parcial 2</option>
+        <option value="3">Parcial 3</option>
+      </select>
+
+      <label for="nota">Calificación:</label>
+      <input type="number" id="nota" min="0" max="10" step="0.1" required>
+
+      <button type="submit">Guardar</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Universidad Tecnológica – Sistema de Calificaciones</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
